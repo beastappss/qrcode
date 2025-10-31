@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Redirecting to a Scout…</title>
+</head>
+<body>
+  <p>Redirecting you to a Scout’s Trail’s End page…</p>
+
+  <script>
+    // List of Scout pages
+    const scouts = [
+      "https://trails-end.com/store/scout/RCLCXMPL", // Aedan
+      "https://trails-end.com/store/scout/XPOI498L"  // Levi
+    ];
+
+    // Pick a random one and redirect
+    const randomScout = scouts[Math.floor(Math.random() * scouts.length)];
+    // Use location.replace so the original page isn't kept in the history
+    window.location.replace(randomScout);
+  </script>
+
+  <!-- Fallback for users with JS disabled -->
+  <noscript>
+    <p>Javascript is disabled. Please choose a scout:</p>
+    <ul>
+      <li><a href="https://trails-end.com/store/scout/RCLCXMPL">Aedan</a></li>
+      <li><a href="https://trails-end.com/store/scout/XPOI498L">Levi</a></li>
+    </ul>
+  </noscript>
+</body>
+</html>
